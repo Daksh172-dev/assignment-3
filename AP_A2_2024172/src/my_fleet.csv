@@ -1,0 +1,6 @@
+Car,101,Mercedes,350.0,100.0,0.0,0
+Bus,103,Volvo,210.0,100.0,0.0,0,23.0
+Truck,102,mahindra,200.0,1000.0,0.0,890.0
+Airplane,104,Airbus,900.0,10000.0,7000.0,0.0,0,500.0
+CargoShip,105,Royal Caribean,150.0,true,4000.0,0.0,7000.0
+Car,111,ferrari,300.0,0.0,0.0,0

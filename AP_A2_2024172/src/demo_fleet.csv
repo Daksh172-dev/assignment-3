@@ -1,0 +1,5 @@
+Car,C-101,HondaCivic,190.0,100.5,95.5,2
+Bus,B-303,Mercedes,130.0,100.0,170.0,25,250.0
+Truck,T-202,Volvo VNL,140.0,100.0,200.0,3000.0
+Airplane,456,boing,800.0,30000.0,100.0,0.0,0,0.0
+CargoShip,505,RoyalShip E,43.0,false,100.0,80050.0,45000.0
